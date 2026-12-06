@@ -9,6 +9,11 @@ Personal [Morphe](https://github.com/MorpheApp) patches.
 | Donetick (`com.donetick.app`) | Client certificate (mTLS) | Presents a client certificate from the Android credential storage when the server requires mutual TLS. |
 
 <!-- PATCHES_START -->
+> **[v1.0.0](https://github.com/Wouter0100/Morphe-Patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**1 patch** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**Donetick**](PATCHES.md#donetick-comdonetickapp) | 1 | `1.2.81` | [`com.donetick.app`](https://play.google.com/store/apps/details?id=com.donetick.app) |
 <!-- PATCHES_END -->
 
 ### Donetick: Client certificate (mTLS)
