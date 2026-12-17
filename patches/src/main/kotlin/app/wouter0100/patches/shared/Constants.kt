@@ -23,4 +23,21 @@ object Constants {
             ),
         ),
     )
+
+    val COMPATIBILITY_DAWARICH = Compatibility(
+        name = "Dawarich",
+        packageName = "app.dawarich.Dawarich",
+        targets = listOf(
+            // The patch finds OkHttp and react-native-webview by signatures and strings that
+            // survive obfuscation, so it is expected to work with future versions too.
+            AppTarget(
+                version = null,
+                isExperimental = true,
+            ),
+            AppTarget(
+                version = "2.8",
+                minSdk = 24,
+            ),
+        ),
+    )
 }
