@@ -10,15 +10,12 @@ object Constants {
         packageName = "com.donetick.app",
         apkFileType = ApkFileType.APK,
         appIconColor = 0x488AFF,
+        // No version pin, so tools that pick the newest listed version patch the latest release.
+        // The patch only touches Capacitor classes that the app keeps unobfuscated, and fails
+        // with a PatchException if they change. Tested with 1.2.81.
         targets = listOf(
-            // The patch only touches Capacitor classes that the app keeps unobfuscated,
-            // so it is expected to work with future versions too.
             AppTarget(
                 version = null,
-                isExperimental = true,
-            ),
-            AppTarget(
-                version = "1.2.81",
                 minSdk = 28,
             ),
         ),
