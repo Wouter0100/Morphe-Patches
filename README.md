@@ -55,7 +55,7 @@ and nothing is bundled in the APK.
 
 ### Dawarich: Client certificate (mTLS)
 
-The Dawarich app (tested with 2.8, version code 153) is a React Native app with some native Kotlin code.
+The Dawarich app (tested with 2.8 and 2.9) is a React Native app with some native Kotlin code.
 All of its HTTP traffic, including the background `UploadWorker` that posts locations to `/api/v1/points`,
 goes through OkHttp, which is obfuscated. OkHttp never answers a client certificate request on its own.
 

@@ -35,6 +35,10 @@ object Constants {
                 isExperimental = true,
             ),
             AppTarget(
+                version = "2.9",
+                minSdk = 24,
+            ),
+            AppTarget(
                 version = "2.8",
                 minSdk = 24,
             ),
