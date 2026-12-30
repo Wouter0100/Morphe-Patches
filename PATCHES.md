@@ -1,12 +1,10 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.1.0-dev.1** (`dev`) · **2 patches** across **2 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.1.0-dev.2** (`dev`) · **2 patches** across **2 apps** · back to [README](README.md)
 
 ---
 
 ## Dawarich (app.dawarich.Dawarich)
-
-**Supported versions:** `2.8`
 
 | Patch | Details |
 |---|---|
