@@ -1,6 +1,6 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.1.0-dev.2** (`dev`) · **2 patches** across **2 apps** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.1.0-dev.3** (`dev`) · **2 patches** across **2 apps** · back to [README](README.md)
 
 ---
 
@@ -13,8 +13,6 @@
 ---
 
 ## Donetick (com.donetick.app)
-
-**Supported versions:** `1.2.81`
 
 | Patch | Details |
 |---|---|

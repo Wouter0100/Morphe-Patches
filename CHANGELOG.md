@@ -1,3 +1,9 @@
+## [1.1.0-dev.3](https://github.com/Wouter0100/Morphe-Patches/compare/v1.1.0-dev.2...v1.1.0-dev.3) (2026-12-30)
+
+### 🚀 Updated App Support
+
+* Patch any Donetick version ([ef34138](https://github.com/Wouter0100/Morphe-Patches/commit/ef341387a7b6c09764321c564b9841ed6b8d72d5))
+
 ## [1.1.0-dev.2](https://github.com/Wouter0100/Morphe-Patches/compare/v1.1.0-dev.1...v1.1.0-dev.2) (2026-12-30)
 
 ### 🚀 Updated App Support

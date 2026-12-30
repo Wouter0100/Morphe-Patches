@@ -10,12 +10,12 @@ Personal [Morphe](https://github.com/MorpheApp) patches.
 | Dawarich (`app.dawarich.Dawarich`) | Client certificate (mTLS) | Same, for the Dawarich location tracking app (API, background uploads, map tiles and WebViews). |
 
 <!-- PATCHES_START -->
-> **[v1.1.0-dev.2](https://github.com/Wouter0100/Morphe-Patches/releases/tag/v1.1.0-dev.2)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**2 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.1.0-dev.3](https://github.com/Wouter0100/Morphe-Patches/releases/tag/v1.1.0-dev.3)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**2 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | # | App | Patches | Version | Package |
 |---|---|---|---|---|
 | 1 | [**Dawarich**](PATCHES.md#dawarich-appdawarichdawarich) | 1 | — | [`app.dawarich.Dawarich`](https://play.google.com/store/apps/details?id=app.dawarich.Dawarich) |
-| 2 | [**Donetick**](PATCHES.md#donetick-comdonetickapp) | 1 | `1.2.81` | [`com.donetick.app`](https://play.google.com/store/apps/details?id=com.donetick.app) |
+| 2 | [**Donetick**](PATCHES.md#donetick-comdonetickapp) | 1 | — | [`com.donetick.app`](https://play.google.com/store/apps/details?id=com.donetick.app) |
 <!-- PATCHES_END -->
 
 ### Donetick: Client certificate (mTLS)
